@@ -4598,3 +4598,56 @@ where NhsNumber is not null
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20value_as_concept_id%20field%20COSD%20V8%20BA%20Observation%20Cancer%20Treatment%20Intent%20mapping){: .btn }
+
+### Oxford respiratory: timed effort.
+* Constant value set to `4072676`. Regular
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20value_as_concept_id%20field%20Oxford%20respiratory:%20timed%20effort.%20mapping){: .btn }
+
+### Oxford respiratory: respiratory function.
+* Constant value set to `4069590`. Normal
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20value_as_concept_id%20field%20Oxford%20respiratory:%20respiratory%20function.%20mapping){: .btn }
+
+### Oxford respiratory: pattern.
+* Constant value set to `4072676`. Regular
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20value_as_concept_id%20field%20Oxford%20respiratory:%20pattern.%20mapping){: .btn }
+
+### Oxford respiratory: breath sounds.
+Source column  `RESULT_VALUE`.
+
+
+|RESULT_VALUE|value_as_concept_id|notes|
+|------|-----|-----|
+|Normal|4069590|Normal|
+|Abnormal|4135493|Abnormal|
+|Reduced|4127781|Reduced|
+
+Notes
+* Only supported source answers are selected by the query. Empty mapped values deliberately retain the original answer text without inventing a standard coded answer.
+
+* `RESULT_VALUE` Result value.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('All Lobes Breath Sounds', 'Lung Sounds Left', 'Lung Sounds Right', 'Left Upper Lobe Breath Sounds', 'Left Lower Lobe Breath Sounds', 'Right Upper Lobe Breath Sounds', 'Right Lower Lobe Breath Sounds')
+  and lower(trim(RESULT_VALUE)) in ('normal', 'abnormal', 'reduced')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20value_as_concept_id%20field%20Oxford%20respiratory:%20breath%20sounds.%20mapping){: .btn }
+
+### Oxford respiratory: airway.
+* Constant value set to `4206640`. Patent
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20value_as_concept_id%20field%20Oxford%20respiratory:%20airway.%20mapping){: .btn }

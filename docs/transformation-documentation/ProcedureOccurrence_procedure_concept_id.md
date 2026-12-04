@@ -575,3 +575,53 @@ Source column  `procedure_source_concept_id`.
 Maps concepts to standard valid concepts in the `procedure` domain.
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20COSD%20V8%20BA%20Procedure%20Occurrence%20Primary%20Procedure%20OPCS%20Procedure%20Date%20mapping){: .btn }
+
+### Oxford respiratory: oxygen therapy.
+* Constant value set to `4239130`. Oxygen therapy
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20oxygen%20therapy.%20mapping){: .btn }
+
+### Oxford respiratory: nitrous oxide oxygen.
+* Constant value set to `4140470`. Nitrous oxide and oxygen gas analgesia
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20nitrous%20oxide%20oxygen.%20mapping){: .btn }
+
+### Oxford respiratory: isolation.
+* Constant value set to `4232396`. Respiratory isolation
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20isolation.%20mapping){: .btn }
+
+### Oxford respiratory: humidified oxygen.
+* Constant value set to `4119964`. Humidified oxygen therapy
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20humidified%20oxygen.%20mapping){: .btn }
+
+### Oxford respiratory: high flow oxygen.
+* Constant value set to `4239130`. Oxygen therapy
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20high%20flow%20oxygen.%20mapping){: .btn }
+
+### Oxford respiratory: cpap.
+* Constant value set to `4165535`. Continuous positive airway pressure ventilation treatment
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20cpap.%20mapping){: .btn }
+
+### Oxford respiratory: bipap.
+* Constant value set to `4177224`. Non-invasive ventilation
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20bipap.%20mapping){: .btn }
+
+### Oxford respiratory: basic support.
+* Constant value set to `44805695`. Basic respiratory support management
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20basic%20support.%20mapping){: .btn }
+
+### Oxford respiratory: assessment.
+* Constant value set to `4309401`. Respiratory assessment
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20assessment.%20mapping){: .btn }
+
+### Oxford respiratory: advanced support.
+* Constant value set to `44805694`. Advanced respiratory support management
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_concept_id%20field%20Oxford%20respiratory:%20advanced%20support.%20mapping){: .btn }

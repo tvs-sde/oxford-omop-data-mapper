@@ -581,3 +581,26 @@ has_toc: false
 <a href="COSDv8BAConditionOccurrenceCancerProgressionICD.svg" target="_blank"><img src="COSDv8BAConditionOccurrenceCancerProgressionICD.svg" /></a>
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=COSDv8BAConditionOccurrenceCancerProgressionICD%20mapping){: .btn }
+<<<<<<< Updated upstream
+=======
+
+## OxfordVitalSignsTracheostomy
+<a href="OxfordVitalSignsTracheostomy.svg" target="_blank"><img src="OxfordVitalSignsTracheostomy.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordVitalSignsTracheostomy%20mapping){: .btn }
+
+## OxfordRespiratorySpontaneousBreathing
+<a href="OxfordRespiratorySpontaneousBreathing.svg" target="_blank"><img src="OxfordRespiratorySpontaneousBreathing.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratorySpontaneousBreathing%20mapping){: .btn }
+
+## OxfordRespiratoryRoomAir
+<a href="OxfordRespiratoryRoomAir.svg" target="_blank"><img src="OxfordRespiratoryRoomAir.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryRoomAir%20mapping){: .btn }
+
+## OxfordRespiratoryOnOxygen
+<a href="OxfordRespiratoryOnOxygen.svg" target="_blank"><img src="OxfordRespiratoryOnOxygen.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryOnOxygen%20mapping){: .btn }
+>>>>>>> Stashed changes

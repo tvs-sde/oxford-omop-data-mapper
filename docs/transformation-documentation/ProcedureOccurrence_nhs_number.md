@@ -2432,3 +2432,235 @@ where NHSNumber is not null
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20COSD%20V8%20BA%20Procedure%20Occurrence%20Primary%20Procedure%20OPCS%20Procedure%20Date%20mapping){: .btn }
+
+### Oxford respiratory: oxygen therapy.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Therapy', 'Oxygen Therapy (Neuro ICU)')
+  and lower(trim(RESULT_VALUE)) in ('nasal cannula', 'nasal cannulae', 'high flow nasal cannula', 'simple mask', 'blow-by', 't-piece', 'aerosol mask', 'optiflow', 'nasal cannulae, optiflow', 'simple mask, optiflow')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20oxygen%20therapy.%20mapping){: .btn }
+
+### Oxford respiratory: nitrous oxide oxygen.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Nitrous Oxide + Oxygen.')
+  and isfinite(try_cast(trim(RESULT_VALUE) as double))
+  and try_cast(trim(RESULT_VALUE) as double) > 0
+  and lower(trim(RESULT_UNITS)) in ('dose(s)', 'inhalation(s)')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20nitrous%20oxide%20oxygen.%20mapping){: .btn }
+
+### Oxford respiratory: isolation.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Nursed in Respiratory Isolation/Cohorted')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20isolation.%20mapping){: .btn }
+
+### Oxford respiratory: humidified oxygen.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Humidified', 'CPAP Oxygen Humidified')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20humidified%20oxygen.%20mapping){: .btn }
+
+### Oxford respiratory: high flow oxygen.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Patient Receiving High Flow Oxygen')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20high%20flow%20oxygen.%20mapping){: .btn }
+
+### Oxford respiratory: cpap.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Therapy')
+  and lower(trim(RESULT_VALUE)) in ('cpap')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20cpap.%20mapping){: .btn }
+
+### Oxford respiratory: bipap.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Therapy')
+  and lower(trim(RESULT_VALUE)) in ('bipap')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20bipap.%20mapping){: .btn }
+
+### Oxford respiratory: basic support.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Basic Respiratory Support Day CC')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20basic%20support.%20mapping){: .btn }
+
+### Oxford respiratory: assessment.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Respiratory Assessment')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20assessment.%20mapping){: .btn }
+
+### Oxford respiratory: advanced support.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number.
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Advanced Respiratory Support Day CC')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20nhs_number%20field%20Oxford%20respiratory:%20advanced%20support.%20mapping){: .btn }
