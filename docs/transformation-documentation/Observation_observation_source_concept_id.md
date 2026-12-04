@@ -228,6 +228,50 @@ order by diagnosis_id, warehouse_identifier
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20ICD-10%20and%20ICD10%20diagnoses%20mapped%20to%20Observation%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
+### Oxford respiratory: timed effort.
+* Constant value set to `4094140`. Respiratory effort
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20timed%20effort.%20mapping){: .btn }
+### Oxford respiratory: smoking history.
+* Constant value set to `3012697`. History of Tobacco use
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20smoking%20history.%20mapping){: .btn }
+### Oxford respiratory: smoking cessation year.
+* Constant value set to `44786668`. Date quit tobacco smoking
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20smoking%20cessation%20year.%20mapping){: .btn }
+### Oxford respiratory: respiratory history.
+* Constant value set to `3017138`. History of Respiratory system disorders
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20respiratory%20history.%20mapping){: .btn }
+### Oxford respiratory: respiratory function.
+* Constant value set to `4300515`. Respiratory function
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20respiratory%20function.%20mapping){: .btn }
+### Oxford respiratory: pattern.
+* Constant value set to `4150612`. Respiratory pattern
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20pattern.%20mapping){: .btn }
+### Oxford respiratory: home oxygen.
+* Constant value set to `4149376`. Home oxygen supply
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20home%20oxygen.%20mapping){: .btn }
+### Oxford respiratory: current smoking.
+* Constant value set to `40766945`. Current smoker
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20current%20smoking.%20mapping){: .btn }
+### Oxford respiratory: breath sounds.
+* Constant value set to `42869827`. Breath sounds
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20breath%20sounds.%20mapping){: .btn }
+### Oxford respiratory: breathlessness.
+* Constant value set to `645972`. Shortness of breath
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20breathlessness.%20mapping){: .btn }
+### Oxford respiratory: airway.
+* Constant value set to `40771567`. Airway status
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20airway.%20mapping){: .btn }
 ### CosdV9FamilialCancerSyndromeSubsidiaryComment
 * Constant value set to `2000500006`. Familial Cancer (Comment)
 
@@ -236,58 +280,3 @@ order by diagnosis_id, warehouse_identifier
 * Constant value set to `2000500006`. Familial Cancer (Comment)
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20CosdV9BreastFamilialCancerSyndromeSubsidiaryComment%20mapping){: .btn }
-
-### Oxford respiratory: timed effort.
-* Constant value set to `4094140`. Respiratory effort
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20timed%20effort.%20mapping){: .btn }
-
-### Oxford respiratory: smoking history.
-* Constant value set to `3012697`. History of Tobacco use
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20smoking%20history.%20mapping){: .btn }
-
-### Oxford respiratory: smoking cessation year.
-* Constant value set to `44786668`. Date quit tobacco smoking
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20smoking%20cessation%20year.%20mapping){: .btn }
-
-### Oxford respiratory: respiratory history.
-* Constant value set to `3017138`. History of Respiratory system disorders
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20respiratory%20history.%20mapping){: .btn }
-
-### Oxford respiratory: respiratory function.
-* Constant value set to `4300515`. Respiratory function
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20respiratory%20function.%20mapping){: .btn }
-
-### Oxford respiratory: pattern.
-* Constant value set to `4150612`. Respiratory pattern
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20pattern.%20mapping){: .btn }
-
-### Oxford respiratory: home oxygen.
-* Constant value set to `4149376`. Home oxygen supply
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20home%20oxygen.%20mapping){: .btn }
-
-### Oxford respiratory: current smoking.
-* Constant value set to `40766945`. Current smoker
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20current%20smoking.%20mapping){: .btn }
-
-### Oxford respiratory: breath sounds.
-* Constant value set to `42869827`. Breath sounds
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20breath%20sounds.%20mapping){: .btn }
-
-### Oxford respiratory: breathlessness.
-* Constant value set to `645972`. Shortness of breath
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20breathlessness.%20mapping){: .btn }
-
-### Oxford respiratory: airway.
-* Constant value set to `40771567`. Airway status
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_source_concept_id%20field%20Oxford%20respiratory:%20airway.%20mapping){: .btn }

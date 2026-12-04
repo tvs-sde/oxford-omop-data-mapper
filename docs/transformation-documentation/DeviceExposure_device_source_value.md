@@ -206,16 +206,15 @@ order by diagnosis_id, warehouse_identifier
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_source_value%20field%20SNOMED%20CT%20diagnoses,%20including%20UK%20ED%20Subset,%20mapped%20to%20Device%20Exposure%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
-
 ### Oxford respiratory: venturi mask.
 Source columns  `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`.
 Separates text with newlines. Trim whitespace.
 
-* `EVENT` Event name.
+* `EVENT` Event name. 
 
-* `RESULT_VALUE` Result value.
+* `RESULT_VALUE` Result value. 
 
-* `RESULT_UNITS` Result units.
+* `RESULT_UNITS` Result units. 
 
 ```sql
 select
@@ -234,16 +233,15 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_source_value%20field%20Oxford%20respiratory:%20venturi%20mask.%20mapping){: .btn }
-
 ### Oxford respiratory: tracheostomy mask.
 Source columns  `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`.
 Separates text with newlines. Trim whitespace.
 
-* `EVENT` Event name.
+* `EVENT` Event name. 
 
-* `RESULT_VALUE` Result value.
+* `RESULT_VALUE` Result value. 
 
-* `RESULT_UNITS` Result units.
+* `RESULT_UNITS` Result units. 
 
 ```sql
 select
@@ -262,16 +260,15 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_source_value%20field%20Oxford%20respiratory:%20tracheostomy%20mask.%20mapping){: .btn }
-
 ### Oxford respiratory: oxygen mask.
 Source columns  `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`.
 Separates text with newlines. Trim whitespace.
 
-* `EVENT` Event name.
+* `EVENT` Event name. 
 
-* `RESULT_VALUE` Result value.
+* `RESULT_VALUE` Result value. 
 
-* `RESULT_UNITS` Result units.
+* `RESULT_UNITS` Result units. 
 
 ```sql
 select
@@ -290,16 +287,15 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_source_value%20field%20Oxford%20respiratory:%20oxygen%20mask.%20mapping){: .btn }
-
 ### Oxford respiratory: nasal cannula.
 Source columns  `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`.
 Separates text with newlines. Trim whitespace.
 
-* `EVENT` Event name.
+* `EVENT` Event name. 
 
-* `RESULT_VALUE` Result value.
+* `RESULT_VALUE` Result value. 
 
-* `RESULT_UNITS` Result units.
+* `RESULT_UNITS` Result units. 
 
 ```sql
 select
@@ -318,16 +314,15 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_source_value%20field%20Oxford%20respiratory:%20nasal%20cannula.%20mapping){: .btn }
-
 ### Oxford respiratory: high flow cannula.
 Source columns  `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`.
 Separates text with newlines. Trim whitespace.
 
-* `EVENT` Event name.
+* `EVENT` Event name. 
 
-* `RESULT_VALUE` Result value.
+* `RESULT_VALUE` Result value. 
 
-* `RESULT_UNITS` Result units.
+* `RESULT_UNITS` Result units. 
 
 ```sql
 select

@@ -216,12 +216,11 @@ order by diagnosis_id, warehouse_identifier
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_exposure_start_datetime%20field%20SNOMED%20CT%20diagnoses,%20including%20UK%20ED%20Subset,%20mapped%20to%20Device%20Exposure%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
-
 ### Oxford respiratory: venturi mask.
 Source column  `EVENT_END_DT_TM`.
 Converts text to dates.
 
-* `EVENT_END_DT_TM` Event timestamp.
+* `EVENT_END_DT_TM` Event timestamp. 
 
 ```sql
 select
@@ -240,12 +239,11 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_exposure_start_datetime%20field%20Oxford%20respiratory:%20venturi%20mask.%20mapping){: .btn }
-
 ### Oxford respiratory: tracheostomy mask.
 Source column  `EVENT_END_DT_TM`.
 Converts text to dates.
 
-* `EVENT_END_DT_TM` Event timestamp.
+* `EVENT_END_DT_TM` Event timestamp. 
 
 ```sql
 select
@@ -264,12 +262,11 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_exposure_start_datetime%20field%20Oxford%20respiratory:%20tracheostomy%20mask.%20mapping){: .btn }
-
 ### Oxford respiratory: oxygen mask.
 Source column  `EVENT_END_DT_TM`.
 Converts text to dates.
 
-* `EVENT_END_DT_TM` Event timestamp.
+* `EVENT_END_DT_TM` Event timestamp. 
 
 ```sql
 select
@@ -288,12 +285,11 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_exposure_start_datetime%20field%20Oxford%20respiratory:%20oxygen%20mask.%20mapping){: .btn }
-
 ### Oxford respiratory: nasal cannula.
 Source column  `EVENT_END_DT_TM`.
 Converts text to dates.
 
-* `EVENT_END_DT_TM` Event timestamp.
+* `EVENT_END_DT_TM` Event timestamp. 
 
 ```sql
 select
@@ -312,12 +308,11 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20device_exposure_start_datetime%20field%20Oxford%20respiratory:%20nasal%20cannula.%20mapping){: .btn }
-
 ### Oxford respiratory: high flow cannula.
 Source column  `EVENT_END_DT_TM`.
 Converts text to dates.
 
-* `EVENT_END_DT_TM` Event timestamp.
+* `EVENT_END_DT_TM` Event timestamp. 
 
 ```sql
 select

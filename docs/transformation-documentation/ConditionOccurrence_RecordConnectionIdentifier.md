@@ -85,47 +85,23 @@ has_toc: false
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20RecordConnectionIdentifier%20field%20SUS%20Inpatient%20Condition%20Occurrence%20mapping){: .btn }
-<<<<<<< Updated upstream
-=======
-
-### Oxford tracheostomy-in-situ condition from Yes answers only.
-* Value copied from `record_connection_identifier`
-
-* `record_connection_identifier` Stable hash of the warehouse identifier and original event timestamp, name, result, units and ranges, preserving distinct positive readings across batches and identifying identical rows on reruns.
-
-```sql
-select
-    patient_identifier_value,
-    EVENT_END_DT_TM,
-    EVENT,
-    md5(to_json(row(WAREHOUSE_IDENTIFIER, EVENT_END_DT_TM, EVENT, RESULT_VALUE,
-        RESULT_UNITS, NORMAL_LOW, NORMAL_HIGH))) as record_connection_identifier
-from ##duckdb_source##
-where trim(EVENT) = 'Tracheostomy In Situ'
-  and lower(trim(RESULT_VALUE)) = 'yes'
-order by all
-```
-
-
-[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20RecordConnectionIdentifier%20field%20Oxford%20tracheostomy-in-situ%20condition%20from%20Yes%20answers%20only.%20mapping){: .btn }
-
 ### Oxford respiratory: spontaneous breathing.
 Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
 Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
 
-* `patient_identifier_value` Patient NHS number.
+* `patient_identifier_value` Patient NHS number. 
 
-* `EVENT_END_DT_TM` Event timestamp.
+* `EVENT_END_DT_TM` Event timestamp. 
 
-* `EVENT` Event name.
+* `EVENT` Event name. 
 
-* `RESULT_VALUE` Result value.
+* `RESULT_VALUE` Result value. 
 
-* `RESULT_UNITS` Result units.
+* `RESULT_UNITS` Result units. 
 
-* `NORMAL_LOW` Lower reference bound.
+* `NORMAL_LOW` Lower reference bound. 
 
-* `NORMAL_HIGH` Upper reference bound.
+* `NORMAL_HIGH` Upper reference bound. 
 
 ```sql
 select
@@ -144,24 +120,23 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20spontaneous%20breathing.%20mapping){: .btn }
-
 ### Oxford respiratory: room air.
 Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
 Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
 
-* `patient_identifier_value` Patient NHS number.
+* `patient_identifier_value` Patient NHS number. 
 
-* `EVENT_END_DT_TM` Event timestamp.
+* `EVENT_END_DT_TM` Event timestamp. 
 
-* `EVENT` Event name.
+* `EVENT` Event name. 
 
-* `RESULT_VALUE` Result value.
+* `RESULT_VALUE` Result value. 
 
-* `RESULT_UNITS` Result units.
+* `RESULT_UNITS` Result units. 
 
-* `NORMAL_LOW` Lower reference bound.
+* `NORMAL_LOW` Lower reference bound. 
 
-* `NORMAL_HIGH` Upper reference bound.
+* `NORMAL_HIGH` Upper reference bound. 
 
 ```sql
 select
@@ -180,24 +155,23 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20room%20air.%20mapping){: .btn }
-
 ### Oxford respiratory: on oxygen.
 Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
 Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
 
-* `patient_identifier_value` Patient NHS number.
+* `patient_identifier_value` Patient NHS number. 
 
-* `EVENT_END_DT_TM` Event timestamp.
+* `EVENT_END_DT_TM` Event timestamp. 
 
-* `EVENT` Event name.
+* `EVENT` Event name. 
 
-* `RESULT_VALUE` Result value.
+* `RESULT_VALUE` Result value. 
 
-* `RESULT_UNITS` Result units.
+* `RESULT_UNITS` Result units. 
 
-* `NORMAL_LOW` Lower reference bound.
+* `NORMAL_LOW` Lower reference bound. 
 
-* `NORMAL_HIGH` Upper reference bound.
+* `NORMAL_HIGH` Upper reference bound. 
 
 ```sql
 select
@@ -216,4 +190,3 @@ order by all
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20on%20oxygen.%20mapping){: .btn }
->>>>>>> Stashed changes
