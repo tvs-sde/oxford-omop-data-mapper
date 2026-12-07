@@ -63,6 +63,46 @@ has_toc: false
 <a href="OxfordDiagnosisProcedureOccurrenceIcd10.svg" target="_blank"><img src="OxfordDiagnosisProcedureOccurrenceIcd10.svg" /></a>
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordDiagnosisProcedureOccurrenceIcd10%20mapping){: .btn }
+## OxfordRespiratoryOxygenTherapy
+<a href="OxfordRespiratoryOxygenTherapy.svg" target="_blank"><img src="OxfordRespiratoryOxygenTherapy.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryOxygenTherapy%20mapping){: .btn }
+## OxfordRespiratoryNitrousOxideOxygen
+<a href="OxfordRespiratoryNitrousOxideOxygen.svg" target="_blank"><img src="OxfordRespiratoryNitrousOxideOxygen.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryNitrousOxideOxygen%20mapping){: .btn }
+## OxfordRespiratoryIsolation
+<a href="OxfordRespiratoryIsolation.svg" target="_blank"><img src="OxfordRespiratoryIsolation.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryIsolation%20mapping){: .btn }
+## OxfordRespiratoryHumidifiedOxygen
+<a href="OxfordRespiratoryHumidifiedOxygen.svg" target="_blank"><img src="OxfordRespiratoryHumidifiedOxygen.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryHumidifiedOxygen%20mapping){: .btn }
+## OxfordRespiratoryHighFlowOxygen
+<a href="OxfordRespiratoryHighFlowOxygen.svg" target="_blank"><img src="OxfordRespiratoryHighFlowOxygen.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryHighFlowOxygen%20mapping){: .btn }
+## OxfordRespiratoryCpap
+<a href="OxfordRespiratoryCpap.svg" target="_blank"><img src="OxfordRespiratoryCpap.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryCpap%20mapping){: .btn }
+## OxfordRespiratoryBipap
+<a href="OxfordRespiratoryBipap.svg" target="_blank"><img src="OxfordRespiratoryBipap.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryBipap%20mapping){: .btn }
+## OxfordRespiratoryBasicSupport
+<a href="OxfordRespiratoryBasicSupport.svg" target="_blank"><img src="OxfordRespiratoryBasicSupport.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryBasicSupport%20mapping){: .btn }
+## OxfordRespiratoryAssessment
+<a href="OxfordRespiratoryAssessment.svg" target="_blank"><img src="OxfordRespiratoryAssessment.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryAssessment%20mapping){: .btn }
+## OxfordRespiratoryAdvancedSupport
+<a href="OxfordRespiratoryAdvancedSupport.svg" target="_blank"><img src="OxfordRespiratoryAdvancedSupport.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryAdvancedSupport%20mapping){: .btn }
 ## COSDv9URProcedureOccurrenceProcedureOpcs
 <a href="COSDv9URProcedureOccurrenceProcedureOpcs.svg" target="_blank"><img src="COSDv9URProcedureOccurrenceProcedureOpcs.svg" /></a>
 

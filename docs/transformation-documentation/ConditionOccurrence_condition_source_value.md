@@ -188,6 +188,87 @@ order by diagnosis_id, warehouse_identifier
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_source_value%20field%20ICD-10%20and%20ICD10%20diagnoses%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
+### Oxford respiratory: spontaneous breathing.
+Source columns  `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`.
+Separates text with newlines. Trim whitespace.
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Breathing Status')
+  and lower(trim(RESULT_VALUE)) in ('spontaneous')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_source_value%20field%20Oxford%20respiratory:%20spontaneous%20breathing.%20mapping){: .btn }
+### Oxford respiratory: room air.
+Source columns  `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`.
+Separates text with newlines. Trim whitespace.
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Therapy', 'Oxygen Therapy (Neuro ICU)')
+  and lower(trim(RESULT_VALUE)) in ('room air')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_source_value%20field%20Oxford%20respiratory:%20room%20air.%20mapping){: .btn }
+### Oxford respiratory: on oxygen.
+Source columns  `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`.
+Separates text with newlines. Trim whitespace.
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Patient Currently on Oxygen')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_source_value%20field%20Oxford%20respiratory:%20on%20oxygen.%20mapping){: .btn }
 ### COSD V9 UR Condition Occurrence Secondary Diagnosis ICD
 * Value copied from `SecondaryDiagnosisIcd`
 

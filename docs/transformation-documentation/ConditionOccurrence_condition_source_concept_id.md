@@ -499,6 +499,18 @@ order by diagnosis_id, warehouse_identifier
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_source_concept_id%20field%20ICD-10%20and%20ICD10%20diagnoses%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
+### Oxford respiratory: spontaneous breathing.
+* Constant value set to `4084312`. Spontaneous respiration
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_source_concept_id%20field%20Oxford%20respiratory:%20spontaneous%20breathing.%20mapping){: .btn }
+### Oxford respiratory: room air.
+* Constant value set to `36716647`. Breathing room air
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_source_concept_id%20field%20Oxford%20respiratory:%20room%20air.%20mapping){: .btn }
+### Oxford respiratory: on oxygen.
+* Constant value set to `37470311`. On oxygen therapy
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_source_concept_id%20field%20Oxford%20respiratory:%20on%20oxygen.%20mapping){: .btn }
 ### COSD V9 UR Condition Occurrence Secondary Diagnosis ICD
 Source column  `SecondaryDiagnosisIcd`.
 Resolve ICD10 codes to standard or non standard OMOP concepts. If code cannot be mapped, map using the parent code.

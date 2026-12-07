@@ -46,6 +46,18 @@ has_toc: false
 * Constant value set to `32817`. EHR
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_type_concept_id%20field%20ICD-10%20and%20ICD10%20diagnoses%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
+### Oxford respiratory: spontaneous breathing.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_type_concept_id%20field%20Oxford%20respiratory:%20spontaneous%20breathing.%20mapping){: .btn }
+### Oxford respiratory: room air.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_type_concept_id%20field%20Oxford%20respiratory:%20room%20air.%20mapping){: .btn }
+### Oxford respiratory: on oxygen.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ConditionOccurrence%20table%20condition_type_concept_id%20field%20Oxford%20respiratory:%20on%20oxygen.%20mapping){: .btn }
 ### COSD V9 UR Condition Occurrence Secondary Diagnosis ICD
 * Constant value set to `32828`. EHR episode record
 

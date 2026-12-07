@@ -313,6 +313,50 @@ has_toc: false
 <a href="OxfordDiagnosisObservationIcd10.svg" target="_blank"><img src="OxfordDiagnosisObservationIcd10.svg" /></a>
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordDiagnosisObservationIcd10%20mapping){: .btn }
+## OxfordRespiratoryTimedEffort
+<a href="OxfordRespiratoryTimedEffort.svg" target="_blank"><img src="OxfordRespiratoryTimedEffort.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryTimedEffort%20mapping){: .btn }
+## OxfordRespiratorySmokingHistory
+<a href="OxfordRespiratorySmokingHistory.svg" target="_blank"><img src="OxfordRespiratorySmokingHistory.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratorySmokingHistory%20mapping){: .btn }
+## OxfordRespiratorySmokingCessationYear
+<a href="OxfordRespiratorySmokingCessationYear.svg" target="_blank"><img src="OxfordRespiratorySmokingCessationYear.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratorySmokingCessationYear%20mapping){: .btn }
+## OxfordRespiratoryRespiratoryHistory
+<a href="OxfordRespiratoryRespiratoryHistory.svg" target="_blank"><img src="OxfordRespiratoryRespiratoryHistory.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryRespiratoryHistory%20mapping){: .btn }
+## OxfordRespiratoryRespiratoryFunction
+<a href="OxfordRespiratoryRespiratoryFunction.svg" target="_blank"><img src="OxfordRespiratoryRespiratoryFunction.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryRespiratoryFunction%20mapping){: .btn }
+## OxfordRespiratoryPattern
+<a href="OxfordRespiratoryPattern.svg" target="_blank"><img src="OxfordRespiratoryPattern.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryPattern%20mapping){: .btn }
+## OxfordRespiratoryHomeOxygen
+<a href="OxfordRespiratoryHomeOxygen.svg" target="_blank"><img src="OxfordRespiratoryHomeOxygen.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryHomeOxygen%20mapping){: .btn }
+## OxfordRespiratoryCurrentSmoking
+<a href="OxfordRespiratoryCurrentSmoking.svg" target="_blank"><img src="OxfordRespiratoryCurrentSmoking.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryCurrentSmoking%20mapping){: .btn }
+## OxfordRespiratoryBreathSounds
+<a href="OxfordRespiratoryBreathSounds.svg" target="_blank"><img src="OxfordRespiratoryBreathSounds.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryBreathSounds%20mapping){: .btn }
+## OxfordRespiratoryBreathlessness
+<a href="OxfordRespiratoryBreathlessness.svg" target="_blank"><img src="OxfordRespiratoryBreathlessness.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryBreathlessness%20mapping){: .btn }
+## OxfordRespiratoryAirway
+<a href="OxfordRespiratoryAirway.svg" target="_blank"><img src="OxfordRespiratoryAirway.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryAirway%20mapping){: .btn }
 ## COSDv9URObservationSmokingStatusCancer
 <a href="COSDv9URObservationSmokingStatusCancer.svg" target="_blank"><img src="COSDv9URObservationSmokingStatusCancer.svg" /></a>
 

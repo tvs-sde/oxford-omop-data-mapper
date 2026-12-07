@@ -64,6 +64,142 @@ has_toc: false
 <a href="OxfordDiagnosisMeasurementIcd10.svg" target="_blank"><img src="OxfordDiagnosisMeasurementIcd10.svg" /></a>
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordDiagnosisMeasurementIcd10%20mapping){: .btn }
+## OxfordRespiratoryVitalCapacity
+<a href="OxfordRespiratoryVitalCapacity.svg" target="_blank"><img src="OxfordRespiratoryVitalCapacity.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryVitalCapacity%20mapping){: .btn }
+## OxfordRespiratorySpontaneousRespiratoryRate
+<a href="OxfordRespiratorySpontaneousRespiratoryRate.svg" target="_blank"><img src="OxfordRespiratorySpontaneousRespiratoryRate.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratorySpontaneousRespiratoryRate%20mapping){: .btn }
+## OxfordRespiratorySlowVitalCapacity
+<a href="OxfordRespiratorySlowVitalCapacity.svg" target="_blank"><img src="OxfordRespiratorySlowVitalCapacity.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratorySlowVitalCapacity%20mapping){: .btn }
+## OxfordRespiratorySlowVitalCapacityPercentPredicted
+<a href="OxfordRespiratorySlowVitalCapacityPercentPredicted.svg" target="_blank"><img src="OxfordRespiratorySlowVitalCapacityPercentPredicted.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratorySlowVitalCapacityPercentPredicted%20mapping){: .btn }
+## OxfordRespiratoryRespiratoryRate
+<a href="OxfordRespiratoryRespiratoryRate.svg" target="_blank"><img src="OxfordRespiratoryRespiratoryRate.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryRespiratoryRate%20mapping){: .btn }
+## OxfordRespiratoryPeakFlow
+<a href="OxfordRespiratoryPeakFlow.svg" target="_blank"><img src="OxfordRespiratoryPeakFlow.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryPeakFlow%20mapping){: .btn }
+## OxfordRespiratoryPeakFlowPredicted
+<a href="OxfordRespiratoryPeakFlowPredicted.svg" target="_blank"><img src="OxfordRespiratoryPeakFlowPredicted.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryPeakFlowPredicted%20mapping){: .btn }
+## OxfordRespiratoryOxygenSaturationTarget
+<a href="OxfordRespiratoryOxygenSaturationTarget.svg" target="_blank"><img src="OxfordRespiratoryOxygenSaturationTarget.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryOxygenSaturationTarget%20mapping){: .btn }
+## OxfordRespiratoryOxygenFlow
+<a href="OxfordRespiratoryOxygenFlow.svg" target="_blank"><img src="OxfordRespiratoryOxygenFlow.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryOxygenFlow%20mapping){: .btn }
+## OxfordRespiratoryMiniAqlqOverall
+<a href="OxfordRespiratoryMiniAqlqOverall.svg" target="_blank"><img src="OxfordRespiratoryMiniAqlqOverall.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryMiniAqlqOverall%20mapping){: .btn }
+## OxfordRespiratoryInspiredOxygen
+<a href="OxfordRespiratoryInspiredOxygen.svg" target="_blank"><img src="OxfordRespiratoryInspiredOxygen.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryInspiredOxygen%20mapping){: .btn }
+## OxfordRespiratoryHadsScore
+<a href="OxfordRespiratoryHadsScore.svg" target="_blank"><img src="OxfordRespiratoryHadsScore.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryHadsScore%20mapping){: .btn }
+## OxfordRespiratoryFvc
+<a href="OxfordRespiratoryFvc.svg" target="_blank"><img src="OxfordRespiratoryFvc.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFvc%20mapping){: .btn }
+## OxfordRespiratoryFvcPredicted
+<a href="OxfordRespiratoryFvcPredicted.svg" target="_blank"><img src="OxfordRespiratoryFvcPredicted.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFvcPredicted%20mapping){: .btn }
+## OxfordRespiratoryFvcPreBronchodilator
+<a href="OxfordRespiratoryFvcPreBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFvcPreBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFvcPreBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryFvcPostBronchodilator
+<a href="OxfordRespiratoryFvcPostBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFvcPostBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFvcPostBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryFvcPercentPredicted
+<a href="OxfordRespiratoryFvcPercentPredicted.svg" target="_blank"><img src="OxfordRespiratoryFvcPercentPredicted.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFvcPercentPredicted%20mapping){: .btn }
+## OxfordRespiratoryFvcPercentPredictedPreBronchodilator
+<a href="OxfordRespiratoryFvcPercentPredictedPreBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFvcPercentPredictedPreBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFvcPercentPredictedPreBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryFvcPercentPredictedPostBronchodilator
+<a href="OxfordRespiratoryFvcPercentPredictedPostBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFvcPercentPredictedPostBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFvcPercentPredictedPostBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryFvcPercentChange
+<a href="OxfordRespiratoryFvcPercentChange.svg" target="_blank"><img src="OxfordRespiratoryFvcPercentChange.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFvcPercentChange%20mapping){: .btn }
+## OxfordRespiratoryFev1
+<a href="OxfordRespiratoryFev1.svg" target="_blank"><img src="OxfordRespiratoryFev1.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1%20mapping){: .btn }
+## OxfordRespiratoryFev1Predicted
+<a href="OxfordRespiratoryFev1Predicted.svg" target="_blank"><img src="OxfordRespiratoryFev1Predicted.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1Predicted%20mapping){: .btn }
+## OxfordRespiratoryFev1PreBronchodilator
+<a href="OxfordRespiratoryFev1PreBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFev1PreBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1PreBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryFev1PostBronchodilator
+<a href="OxfordRespiratoryFev1PostBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFev1PostBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1PostBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryFev1PercentPredicted
+<a href="OxfordRespiratoryFev1PercentPredicted.svg" target="_blank"><img src="OxfordRespiratoryFev1PercentPredicted.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1PercentPredicted%20mapping){: .btn }
+## OxfordRespiratoryFev1PercentPredictedPreBronchodilator
+<a href="OxfordRespiratoryFev1PercentPredictedPreBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFev1PercentPredictedPreBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1PercentPredictedPreBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryFev1PercentPredictedPostBronchodilator
+<a href="OxfordRespiratoryFev1PercentPredictedPostBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFev1PercentPredictedPostBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1PercentPredictedPostBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryFev1PercentChange
+<a href="OxfordRespiratoryFev1PercentChange.svg" target="_blank"><img src="OxfordRespiratoryFev1PercentChange.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1PercentChange%20mapping){: .btn }
+## OxfordRespiratoryFev1FvcRatio
+<a href="OxfordRespiratoryFev1FvcRatio.svg" target="_blank"><img src="OxfordRespiratoryFev1FvcRatio.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1FvcRatio%20mapping){: .btn }
+## OxfordRespiratoryFev1FvcRatioPreBronchodilator
+<a href="OxfordRespiratoryFev1FvcRatioPreBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFev1FvcRatioPreBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1FvcRatioPreBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryFev1FvcRatioPostBronchodilator
+<a href="OxfordRespiratoryFev1FvcRatioPostBronchodilator.svg" target="_blank"><img src="OxfordRespiratoryFev1FvcRatioPostBronchodilator.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryFev1FvcRatioPostBronchodilator%20mapping){: .btn }
+## OxfordRespiratoryExhaledNitricOxide
+<a href="OxfordRespiratoryExhaledNitricOxide.svg" target="_blank"><img src="OxfordRespiratoryExhaledNitricOxide.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryExhaledNitricOxide%20mapping){: .btn }
+## OxfordRespiratoryEwsRespiratoryRate
+<a href="OxfordRespiratoryEwsRespiratoryRate.svg" target="_blank"><img src="OxfordRespiratoryEwsRespiratoryRate.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryEwsRespiratoryRate%20mapping){: .btn }
+## OxfordRespiratoryEndTidalCo2
+<a href="OxfordRespiratoryEndTidalCo2.svg" target="_blank"><img src="OxfordRespiratoryEndTidalCo2.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryEndTidalCo2%20mapping){: .btn }
 ## COSDv9URMeasurementTumourLaterality
 <a href="COSDv9URMeasurementTumourLaterality.svg" target="_blank"><img src="COSDv9URMeasurementTumourLaterality.svg" /></a>
 

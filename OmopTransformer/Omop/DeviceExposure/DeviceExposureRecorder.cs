@@ -145,6 +145,19 @@ from omop_staging.device_exposure_row r
         on r.nhs_number = p.person_source_value
 where 
     (
+        r.RecordConnectionIdentifier is not null and
+        not exists (
+            select 1
+            from cdm.device_exposure vo
+            where vo.RecordConnectionIdentifier = r.RecordConnectionIdentifier
+                and vo.person_id = p.person_id
+                and vo.device_concept_id = r.device_concept_id
+                and vo.device_exposure_start_date = r.device_exposure_start_date
+                and vo.device_exposure_end_date = r.device_exposure_end_date
+        )
+    )
+    or
+    (
         r.HospitalProviderSpellNumber is not null and
         not exists (
             select 1

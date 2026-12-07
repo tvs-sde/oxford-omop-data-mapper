@@ -60,6 +60,18 @@ has_toc: false
 <a href="OxfordDiagnosisConditionOccurrenceIcd10.svg" target="_blank"><img src="OxfordDiagnosisConditionOccurrenceIcd10.svg" /></a>
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordDiagnosisConditionOccurrenceIcd10%20mapping){: .btn }
+## OxfordRespiratorySpontaneousBreathing
+<a href="OxfordRespiratorySpontaneousBreathing.svg" target="_blank"><img src="OxfordRespiratorySpontaneousBreathing.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratorySpontaneousBreathing%20mapping){: .btn }
+## OxfordRespiratoryRoomAir
+<a href="OxfordRespiratoryRoomAir.svg" target="_blank"><img src="OxfordRespiratoryRoomAir.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryRoomAir%20mapping){: .btn }
+## OxfordRespiratoryOnOxygen
+<a href="OxfordRespiratoryOnOxygen.svg" target="_blank"><img src="OxfordRespiratoryOnOxygen.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordRespiratoryOnOxygen%20mapping){: .btn }
 ## COSDv9URConditionOccurrenceSecondaryDiagnosisICD
 <a href="COSDv9URConditionOccurrenceSecondaryDiagnosisICD.svg" target="_blank"><img src="COSDv9URConditionOccurrenceSecondaryDiagnosisICD.svg" /></a>
 

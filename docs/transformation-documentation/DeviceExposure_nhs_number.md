@@ -201,3 +201,113 @@ order by diagnosis_id, warehouse_identifier
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20nhs_number%20field%20SNOMED%20CT%20diagnoses,%20including%20UK%20ED%20Subset,%20mapped%20to%20Device%20Exposure%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
+### Oxford respiratory: venturi mask.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Device', 'Paed Oxygen Device')
+  and lower(trim(RESULT_VALUE)) in ('other: venturi', 'other: venturi mask')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20nhs_number%20field%20Oxford%20respiratory:%20venturi%20mask.%20mapping){: .btn }
+### Oxford respiratory: tracheostomy mask.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Device', 'Paed Oxygen Device')
+  and lower(trim(RESULT_VALUE)) in ('other: tracheostomy mask')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20nhs_number%20field%20Oxford%20respiratory:%20tracheostomy%20mask.%20mapping){: .btn }
+### Oxford respiratory: oxygen mask.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Device', 'Paed Oxygen Device')
+  and lower(trim(RESULT_VALUE)) in ('simple mask', 'other: mask', 'other: face mask', 'other: normal mask')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20nhs_number%20field%20Oxford%20respiratory:%20oxygen%20mask.%20mapping){: .btn }
+### Oxford respiratory: nasal cannula.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Device', 'Paed Oxygen Device')
+  and lower(trim(RESULT_VALUE)) in ('nasal cannulae 0.01 - 6l/min', 'nasal cannulae 0.01 - 2l/min', 'nasal cannulae 0.5 - 4l/min', 'other: nasal cannulae', 'other: nasal')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20nhs_number%20field%20Oxford%20respiratory:%20nasal%20cannula.%20mapping){: .btn }
+### Oxford respiratory: high flow cannula.
+* Value copied from `patient_identifier_value`
+
+* `patient_identifier_value` Patient NHS number. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Device', 'Paed Oxygen Device')
+  and lower(trim(RESULT_VALUE)) in ('other: optiflow', 'other: high flow nasal')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20DeviceExposure%20table%20nhs_number%20field%20Oxford%20respiratory:%20high%20flow%20cannula.%20mapping){: .btn }

@@ -88,7 +88,9 @@ internal class RecordProvider : IRecordProvider
                 _ => throw UnsupportedType(dialect)
             };
 
-            return (await connection.QueryAsync<T>(batchQuery, cancellationToken)).ToList().AsReadOnly();
+            var command = new CommandDefinition(batchQuery, cancellationToken: cancellationToken);
+
+            return (await connection.QueryAsync<T>(command)).ToList().AsReadOnly();
         }
 
         if (batchNumber == 0)
