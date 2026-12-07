@@ -850,6 +850,260 @@ order by diagnosis_id, warehouse_identifier
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20ICD-10%20and%20ICD10%20diagnoses%20mapped%20to%20Observation%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
+### Oxford respiratory: timed effort.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Respiratory Effort at 1 minute', 'Respiratory Effort at 5 minutes', 'Respiratory Effort at 10 minutes', '(M) Respiratory Effort at 1 minute', '(M) Respiratory Effort at 5 minutes', '(M) Respiratory Effort at 10 minutes')
+  and lower(trim(RESULT_VALUE)) in ('regular')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20timed%20effort.%20mapping){: .btn }
+### Oxford respiratory: smoking history.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Did the Patient Use to Smoke?')
+  and lower(trim(RESULT_VALUE)) in ('yes', 'no')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20smoking%20history.%20mapping){: .btn }
+### Oxford respiratory: smoking cessation year.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Date Last Smoked (YYYY)?')
+  and regexp_full_match(trim(RESULT_VALUE), '(18|19|20)[0-9]{2}')
+  and try_cast(trim(RESULT_VALUE) as integer) <= year(current_date)
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20smoking%20cessation%20year.%20mapping){: .btn }
+### Oxford respiratory: respiratory history.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('History of Breathing Problems?', 'H/O lung problems/respiratory conditions', 'H/O Lung infections')
+  and lower(trim(RESULT_VALUE)) = 'yes'
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20respiratory%20history.%20mapping){: .btn }
+### Oxford respiratory: respiratory function.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Respirations')
+  and lower(trim(RESULT_VALUE)) in ('normal', 'other: normal')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20respiratory%20function.%20mapping){: .btn }
+### Oxford respiratory: pattern.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Pattern of Breathing', 'Respiratory Pattern')
+  and lower(trim(RESULT_VALUE)) in ('regular')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20pattern.%20mapping){: .btn }
+### Oxford respiratory: home oxygen.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Patient on Home Oxygen')
+  and lower(trim(RESULT_VALUE)) = 'yes'
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20home%20oxygen.%20mapping){: .btn }
+### Oxford respiratory: current smoking.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Does the Patient Smoke?')
+  and lower(trim(RESULT_VALUE)) in ('yes', 'no')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20current%20smoking.%20mapping){: .btn }
+### Oxford respiratory: breath sounds.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('All Lobes Breath Sounds', 'Lung Sounds Left', 'Lung Sounds Right', 'Left Upper Lobe Breath Sounds', 'Left Lower Lobe Breath Sounds', 'Right Upper Lobe Breath Sounds', 'Right Lower Lobe Breath Sounds')
+  and lower(trim(RESULT_VALUE)) in ('normal', 'abnormal', 'reduced')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20breath%20sounds.%20mapping){: .btn }
+### Oxford respiratory: breathlessness.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Shortness of Breath:')
+  and lower(trim(RESULT_VALUE)) in ('no', 'on exertion')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20breathlessness.%20mapping){: .btn }
+### Oxford respiratory: airway.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Airway')
+  and lower(trim(RESULT_VALUE)) in ('patent')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_datetime%20field%20Oxford%20respiratory:%20airway.%20mapping){: .btn }
 ### COSD V9 UR Observation Smoking Status Cancer
 Source column  `DateOfPrimaryDiagnosisClinicallyAgreed`.
 Converts text to dates.

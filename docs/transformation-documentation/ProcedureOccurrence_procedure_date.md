@@ -303,6 +303,238 @@ order by diagnosis_id, warehouse_identifier
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20ICD-10%20and%20ICD10%20diagnoses%20mapped%20to%20Procedure%20Occurrence%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
+### Oxford respiratory: oxygen therapy.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Therapy', 'Oxygen Therapy (Neuro ICU)')
+  and lower(trim(RESULT_VALUE)) in ('nasal cannula', 'nasal cannulae', 'high flow nasal cannula', 'simple mask', 'blow-by', 't-piece', 'aerosol mask', 'optiflow', 'nasal cannulae, optiflow', 'simple mask, optiflow')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20oxygen%20therapy.%20mapping){: .btn }
+### Oxford respiratory: nitrous oxide oxygen.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Nitrous Oxide + Oxygen.')
+  and isfinite(try_cast(trim(RESULT_VALUE) as double))
+  and try_cast(trim(RESULT_VALUE) as double) > 0
+  and lower(trim(RESULT_UNITS)) in ('dose(s)', 'inhalation(s)')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20nitrous%20oxide%20oxygen.%20mapping){: .btn }
+### Oxford respiratory: isolation.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Nursed in Respiratory Isolation/Cohorted')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20isolation.%20mapping){: .btn }
+### Oxford respiratory: humidified oxygen.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Humidified', 'CPAP Oxygen Humidified')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20humidified%20oxygen.%20mapping){: .btn }
+### Oxford respiratory: high flow oxygen.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Patient Receiving High Flow Oxygen')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20high%20flow%20oxygen.%20mapping){: .btn }
+### Oxford respiratory: cpap.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Therapy')
+  and lower(trim(RESULT_VALUE)) in ('cpap')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20cpap.%20mapping){: .btn }
+### Oxford respiratory: bipap.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Oxygen Therapy')
+  and lower(trim(RESULT_VALUE)) in ('bipap')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20bipap.%20mapping){: .btn }
+### Oxford respiratory: basic support.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Basic Respiratory Support Day CC')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20basic%20support.%20mapping){: .btn }
+### Oxford respiratory: assessment.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Respiratory Assessment')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20assessment.%20mapping){: .btn }
+### Oxford respiratory: advanced support.
+Source column  `EVENT_END_DT_TM`.
+Converts text to dates.
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Advanced Respiratory Support Day CC')
+  and lower(trim(RESULT_VALUE)) in ('yes')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20ProcedureOccurrence%20table%20procedure_date%20field%20Oxford%20respiratory:%20advanced%20support.%20mapping){: .btn }
 ### COSD V9 UR Procedure Occurrence Procedure Opcs
 Source column  `ProcedureDate`.
 Converts text to dates.

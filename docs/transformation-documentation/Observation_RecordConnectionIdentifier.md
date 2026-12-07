@@ -481,3 +481,389 @@ and d.AccidentAndEmergencyDiagnosis in ('20','201')
 
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20SUS%20AE%20Diabetic%20Patient%20mapping){: .btn }
+### Oxford respiratory: timed effort.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Respiratory Effort at 1 minute', 'Respiratory Effort at 5 minutes', 'Respiratory Effort at 10 minutes', '(M) Respiratory Effort at 1 minute', '(M) Respiratory Effort at 5 minutes', '(M) Respiratory Effort at 10 minutes')
+  and lower(trim(RESULT_VALUE)) in ('regular')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20timed%20effort.%20mapping){: .btn }
+### Oxford respiratory: smoking history.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Did the Patient Use to Smoke?')
+  and lower(trim(RESULT_VALUE)) in ('yes', 'no')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20smoking%20history.%20mapping){: .btn }
+### Oxford respiratory: smoking cessation year.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Date Last Smoked (YYYY)?')
+  and regexp_full_match(trim(RESULT_VALUE), '(18|19|20)[0-9]{2}')
+  and try_cast(trim(RESULT_VALUE) as integer) <= year(current_date)
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20smoking%20cessation%20year.%20mapping){: .btn }
+### Oxford respiratory: respiratory history.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('History of Breathing Problems?', 'H/O lung problems/respiratory conditions', 'H/O Lung infections')
+  and lower(trim(RESULT_VALUE)) = 'yes'
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20respiratory%20history.%20mapping){: .btn }
+### Oxford respiratory: respiratory function.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Respirations')
+  and lower(trim(RESULT_VALUE)) in ('normal', 'other: normal')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20respiratory%20function.%20mapping){: .btn }
+### Oxford respiratory: pattern.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Pattern of Breathing', 'Respiratory Pattern')
+  and lower(trim(RESULT_VALUE)) in ('regular')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20pattern.%20mapping){: .btn }
+### Oxford respiratory: home oxygen.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Patient on Home Oxygen')
+  and lower(trim(RESULT_VALUE)) = 'yes'
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20home%20oxygen.%20mapping){: .btn }
+### Oxford respiratory: current smoking.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Does the Patient Smoke?')
+  and lower(trim(RESULT_VALUE)) in ('yes', 'no')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20current%20smoking.%20mapping){: .btn }
+### Oxford respiratory: breath sounds.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('All Lobes Breath Sounds', 'Lung Sounds Left', 'Lung Sounds Right', 'Left Upper Lobe Breath Sounds', 'Left Lower Lobe Breath Sounds', 'Right Upper Lobe Breath Sounds', 'Right Lower Lobe Breath Sounds')
+  and lower(trim(RESULT_VALUE)) in ('normal', 'abnormal', 'reduced')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20breath%20sounds.%20mapping){: .btn }
+### Oxford respiratory: breathlessness.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Shortness of Breath:')
+  and lower(trim(RESULT_VALUE)) in ('no', 'on exertion')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20breathlessness.%20mapping){: .btn }
+### Oxford respiratory: airway.
+Source columns  `patient_identifier_value`, `EVENT_END_DT_TM`, `EVENT`, `RESULT_VALUE`, `RESULT_UNITS`, `NORMAL_LOW`, `NORMAL_HIGH`.
+Computes a stable 48-character key from all seven original source fields using the first 24 bytes of SHA-256. Identical rows share a key; changes to patient, timestamp, event, result, units or bounds produce a different key. This is record identity, not a source event ID.
+
+* `patient_identifier_value` Patient NHS number. 
+
+* `EVENT_END_DT_TM` Event timestamp. 
+
+* `EVENT` Event name. 
+
+* `RESULT_VALUE` Result value. 
+
+* `RESULT_UNITS` Result units. 
+
+* `NORMAL_LOW` Lower reference bound. 
+
+* `NORMAL_HIGH` Upper reference bound. 
+
+```sql
+select
+    patient_identifier_value,
+    EVENT_END_DT_TM,
+    EVENT,
+    RESULT_VALUE,
+    RESULT_UNITS,
+    NORMAL_LOW,
+    NORMAL_HIGH
+from ##duckdb_source##
+where trim(EVENT) in ('Airway')
+  and lower(trim(RESULT_VALUE)) in ('patent')
+order by all
+```
+
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20RecordConnectionIdentifier%20field%20Oxford%20respiratory:%20airway.%20mapping){: .btn }

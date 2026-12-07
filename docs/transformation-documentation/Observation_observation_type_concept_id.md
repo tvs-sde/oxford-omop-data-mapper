@@ -142,6 +142,50 @@ has_toc: false
 * Constant value set to `32817`. EHR
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20ICD-10%20and%20ICD10%20diagnoses%20mapped%20to%20Observation%20from%20databricks_diagnosis.parquet.%20mapping){: .btn }
+### Oxford respiratory: timed effort.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20timed%20effort.%20mapping){: .btn }
+### Oxford respiratory: smoking history.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20smoking%20history.%20mapping){: .btn }
+### Oxford respiratory: smoking cessation year.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20smoking%20cessation%20year.%20mapping){: .btn }
+### Oxford respiratory: respiratory history.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20respiratory%20history.%20mapping){: .btn }
+### Oxford respiratory: respiratory function.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20respiratory%20function.%20mapping){: .btn }
+### Oxford respiratory: pattern.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20pattern.%20mapping){: .btn }
+### Oxford respiratory: home oxygen.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20home%20oxygen.%20mapping){: .btn }
+### Oxford respiratory: current smoking.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20current%20smoking.%20mapping){: .btn }
+### Oxford respiratory: breath sounds.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20breath%20sounds.%20mapping){: .btn }
+### Oxford respiratory: breathlessness.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20breathlessness.%20mapping){: .btn }
+### Oxford respiratory: airway.
+* Constant value set to `32817`. EHR
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Observation%20table%20observation_type_concept_id%20field%20Oxford%20respiratory:%20airway.%20mapping){: .btn }
 ### COSD V9 UR Observation Smoking Status Cancer
 * Constant value set to `32828`. EHR episode record
 

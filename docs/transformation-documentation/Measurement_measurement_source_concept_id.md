@@ -1669,6 +1669,142 @@ order by diagnosis_id, warehouse_identifier
 * Constant value set to `3032652`. Glasgow coma score (SNOMED CT 248241002)
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20numeric%20Glasgow%20Coma%20Score%20totals;%20component%20responses%20are%20excluded.%20mapping){: .btn }
+### Oxford respiratory: vital capacity.
+* Constant value set to `3004305`. Vital capacity
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20vital%20capacity.%20mapping){: .btn }
+### Oxford respiratory: spontaneous respiratory rate.
+* Constant value set to `4154772`. Rate of spontaneous respiration
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20spontaneous%20respiratory%20rate.%20mapping){: .btn }
+### Oxford respiratory: slow vital capacity.
+* Constant value set to `4308122`. Slow vital capacity
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20slow%20vital%20capacity.%20mapping){: .btn }
+### Oxford respiratory: slow vital capacity percent predicted.
+* Constant value set to `40483354`. Percentage of predicted vital capacity
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20slow%20vital%20capacity%20percent%20predicted.%20mapping){: .btn }
+### Oxford respiratory: respiratory rate.
+* Constant value set to `3024171`. Respiratory rate
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20respiratory%20rate.%20mapping){: .btn }
+### Oxford respiratory: peak flow.
+* Constant value set to `4087260`. Peak expiratory flow rate
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20peak%20flow.%20mapping){: .btn }
+### Oxford respiratory: peak flow predicted.
+* Constant value set to `4208965`. Expected peak expiratory flow rate
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20peak%20flow%20predicted.%20mapping){: .btn }
+### Oxford respiratory: oxygen saturation target.
+* Constant value set to `44809212`. Target peripheral oxygen saturation
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20oxygen%20saturation%20target.%20mapping){: .btn }
+### Oxford respiratory: oxygen flow.
+* Constant value set to `3005629`. Inhaled oxygen flow rate
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20oxygen%20flow.%20mapping){: .btn }
+### Oxford respiratory: mini aqlq overall.
+* Constant value set to `40482037`. Mini asthma quality of life questionnaire
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20mini%20aqlq%20overall.%20mapping){: .btn }
+### Oxford respiratory: inspired oxygen.
+* Constant value set to `3020716`. Inhaled oxygen concentration
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20inspired%20oxygen.%20mapping){: .btn }
+### Oxford respiratory: hads score.
+* Constant value set to `4165145`. Hospital anxiety and depression scale
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20hads%20score.%20mapping){: .btn }
+### Oxford respiratory: fvc.
+* Constant value set to `3020158`. Forced vital capacity
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fvc.%20mapping){: .btn }
+### Oxford respiratory: fvc predicted.
+* Constant value set to `3002094`. Forced vital capacity predicted
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fvc%20predicted.%20mapping){: .btn }
+### Oxford respiratory: fvc pre bronchodilator.
+* Constant value set to `3037879`. Forced vital capacity before bronchodilation
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fvc%20pre%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: fvc post bronchodilator.
+* Constant value set to `3001668`. Forced vital capacity after bronchodilation
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fvc%20post%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: fvc percent predicted.
+* Constant value set to `3005600`. FVC measured/predicted
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fvc%20percent%20predicted.%20mapping){: .btn }
+### Oxford respiratory: fvc percent predicted pre bronchodilator.
+* Constant value set to `3020076`. FVC before bronchodilation measured/predicted
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fvc%20percent%20predicted%20pre%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: fvc percent predicted post bronchodilator.
+* Constant value set to `3004424`. FVC after bronchodilation measured/predicted
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fvc%20percent%20predicted%20post%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: fvc percent change.
+* Constant value set to `44811087`. FVC post bronchodilator percentage change
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fvc%20percent%20change.%20mapping){: .btn }
+### Oxford respiratory: fev1.
+* Constant value set to `3024653`. FEV1
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1.%20mapping){: .btn }
+### Oxford respiratory: fev1 predicted.
+* Constant value set to `3022891`. FEV1 predicted
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20predicted.%20mapping){: .btn }
+### Oxford respiratory: fev1 pre bronchodilator.
+* Constant value set to `3005025`. FEV1 before bronchodilation
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20pre%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: fev1 post bronchodilator.
+* Constant value set to `3023550`. FEV1 after bronchodilation
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20post%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: fev1 percent predicted.
+* Constant value set to `3011708`. FEV1 measured/predicted
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20percent%20predicted.%20mapping){: .btn }
+### Oxford respiratory: fev1 percent predicted pre bronchodilator.
+* Constant value set to `3011708`. FEV1 measured/predicted
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20percent%20predicted%20pre%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: fev1 percent predicted post bronchodilator.
+* Constant value set to `40491860`. Percentage predicted FEV1 after bronchodilation
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20percent%20predicted%20post%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: fev1 percent change.
+* Constant value set to `42868472`. FEV1 percent change
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20percent%20change.%20mapping){: .btn }
+### Oxford respiratory: fev1 fvc ratio.
+* Constant value set to `3011505`. FEV1/FVC
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20fvc%20ratio.%20mapping){: .btn }
+### Oxford respiratory: fev1 fvc ratio pre bronchodilator.
+* Constant value set to `4233038`. FEV1/FVC ratio before bronchodilator
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20fvc%20ratio%20pre%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: fev1 fvc ratio post bronchodilator.
+* Constant value set to `42868459`. FEV1/FVC after bronchodilation
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20fev1%20fvc%20ratio%20post%20bronchodilator.%20mapping){: .btn }
+### Oxford respiratory: exhaled nitric oxide.
+* Constant value set to `36031807`. Fractional concentration of exhaled nitric oxide
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20exhaled%20nitric%20oxide.%20mapping){: .btn }
+### Oxford respiratory: ews respiratory rate.
+* Constant value set to `3024171`. Respiratory rate
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20ews%20respiratory%20rate.%20mapping){: .btn }
+### Oxford respiratory: end tidal co2.
+* Constant value set to `3035357`. Carbon dioxide partial pressure in exhaled gas at end expiration
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OMOP%20Measurement%20table%20measurement_source_concept_id%20field%20Oxford%20respiratory:%20end%20tidal%20co2.%20mapping){: .btn }
 ### COSD V9 UR Measurement TNM Category Integrated Stage
 * Constant value set to `2000500013`. TNMCategoryIntegratedStage
 
