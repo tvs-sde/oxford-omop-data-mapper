@@ -60,6 +60,10 @@ has_toc: false
 <a href="OxfordDiagnosisConditionOccurrenceIcd10.svg" target="_blank"><img src="OxfordDiagnosisConditionOccurrenceIcd10.svg" /></a>
 
 [Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordDiagnosisConditionOccurrenceIcd10%20mapping){: .btn }
+## OxfordVitalSignsTracheostomy
+<a href="OxfordVitalSignsTracheostomy.svg" target="_blank"><img src="OxfordVitalSignsTracheostomy.svg" /></a>
+
+[Comment or raise an issue for this mapping.](https://github.com/tvs-sde/oxford-omop-data-mapper/issues/new?title=OxfordVitalSignsTracheostomy%20mapping){: .btn }
 ## OxfordRespiratorySpontaneousBreathing
 <a href="OxfordRespiratorySpontaneousBreathing.svg" target="_blank"><img src="OxfordRespiratorySpontaneousBreathing.svg" /></a>
 
