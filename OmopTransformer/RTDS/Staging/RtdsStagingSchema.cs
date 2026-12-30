@@ -17,6 +17,6 @@ internal class RtdsStagingSchema : StagingSchema, IRtdsStagingSchema
         "truncate table omop_staging.RTDS_3_Prescription;",
         "truncate table omop_staging.RTDS_4_Exposures;",
         "truncate table omop_staging.RTDS_5_Diagnosis_Course;",
-        "truncate table omop_staging.RTDS_PASSDATA;"
+        "truncate table omop_staging.RTDS_PASDATA;"
     ];
 }
